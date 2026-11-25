@@ -5370,7 +5370,7 @@ namespace ContinuumNS
                         if (!File.Exists(scriptPath))
                             throw new FileNotFoundException("ERA5 downloader script not found.", scriptPath);                       
 
-                        string pythonScript = scriptPath + " \"" + refData.folderLocation + "\" " + thisDate.Year + " " + thisDate.Month + " "
+                        string pythonScript = "\"" + scriptPath + "\" \"" + refData.folderLocation + "\" " + thisDate.Year + " " + thisDate.Month + " "
                             + thisDate.Day + " " + minLat.ToString() + " " + maxLat.ToString() + " " + minLong.ToString() + " " + maxLong.ToString() + " " + incl10mWS.ToString() + " " + incl10mGust.ToString();
 
                         Debug.WriteLine(pythonScript);
@@ -5454,7 +5454,7 @@ namespace ContinuumNS
                         if (!File.Exists(scriptPath))
                             throw new FileNotFoundException("ERA5 downloader script not found.", scriptPath);
 
-                        string pythonScript = scriptPath + " \"" + refData.folderLocation + "\" " + thisDate.Year + " " + thisDate.Month + " "
+                        string pythonScript = "\"" + scriptPath + "\" \"" + refData.folderLocation + "\" " + thisDate.Year + " " + thisDate.Month + " "
                             + " " + minLat.ToString() + " " + maxLat.ToString() + " " + minLong.ToString() + " " + maxLong.ToString() + " " + incl10mWS.ToString() + " " + incl10mGust.ToString();
 
                         Debug.WriteLine(pythonScript);
