@@ -7743,15 +7743,13 @@ namespace ContinuumNS
             // Returns true if CDS API is not installed
             bool gotCDSAPI = false;
 
-            string pythonPath = Environment.GetEnvironmentVariable("python") + "\\python.exe";
-
             string pythonScript = "ERA5_CredsCheck.py";
 
             try
             {
                 ProcessStartInfo start = new ProcessStartInfo();
-                start.WorkingDirectory = Directory.GetCurrentDirectory();
-                start.FileName = pythonPath;
+                start.WorkingDirectory = Directory.GetCurrentDirectory(); 
+                start.FileName = "python";
                 start.Arguments = pythonScript;
                 start.UseShellExecute = false;
                 start.RedirectStandardOutput = true;

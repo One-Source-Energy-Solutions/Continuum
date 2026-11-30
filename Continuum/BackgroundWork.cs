@@ -5350,23 +5350,12 @@ namespace ContinuumNS
                     }
 
                     if (fileExists == false)
-                    {
-                        // Get Python installation directory from environment variable
-                        string pythonInstallDir = Environment.GetEnvironmentVariable("python");
-
-                        if (string.IsNullOrWhiteSpace(pythonInstallDir))
-                            throw new Exception("Python environment variable is not configured.");
-
-                        // Full path to Python executable
-                        string pythonPath = Path.Combine(pythonInstallDir, "python.exe");
+                    {                        
 
                         // Full path to downloader script
                         string scriptPath = Path.Combine(AppContext.BaseDirectory, "ERA5_Downloader.py");
 
-                        // Verify both files exist
-                        if (!File.Exists(pythonPath))
-                            throw new FileNotFoundException("Python executable not found.", pythonPath);
-
+                       
                         if (!File.Exists(scriptPath))
                             throw new FileNotFoundException("ERA5 downloader script not found.", scriptPath);                       
 
@@ -5376,7 +5365,7 @@ namespace ContinuumNS
                         Debug.WriteLine(pythonScript);
                         ProcessStartInfo start = new ProcessStartInfo();
                         start.WorkingDirectory = Directory.GetCurrentDirectory();
-                        start.FileName = pythonPath;
+                        start.FileName = "python";
                         start.Arguments = pythonScript;
                         start.UseShellExecute = false;
                         start.RedirectStandardOutput = true;
@@ -5434,22 +5423,10 @@ namespace ContinuumNS
                     }
 
                     if (fileExists == false)
-                    {
-                        // Get Python installation directory from environment variable
-                        string pythonInstallDir = Environment.GetEnvironmentVariable("python");
-
-                        if (string.IsNullOrWhiteSpace(pythonInstallDir))
-                            throw new Exception("Python environment variable is not configured.");
-
-                        // Full path to Python executable
-                        string pythonPath = Path.Combine(pythonInstallDir, "python.exe");
+                    {                     
 
                         // Full path to downloader script
-                        string scriptPath = Path.Combine(AppContext.BaseDirectory, "ERA5_MonthlyDownloader.py");
-
-                        // Verify both files exist
-                        if (!File.Exists(pythonPath))
-                            throw new FileNotFoundException("Python executable not found.", pythonPath);
+                        string scriptPath = Path.Combine(AppContext.BaseDirectory, "ERA5_MonthlyDownloader.py");                                                
 
                         if (!File.Exists(scriptPath))
                             throw new FileNotFoundException("ERA5 downloader script not found.", scriptPath);
@@ -5460,7 +5437,7 @@ namespace ContinuumNS
                         Debug.WriteLine(pythonScript);
                         ProcessStartInfo start = new ProcessStartInfo();
                         start.WorkingDirectory = Directory.GetCurrentDirectory();
-                        start.FileName = pythonPath;
+                        start.FileName = "python";
                         start.Arguments = pythonScript;
                         start.UseShellExecute = false;
                         start.RedirectStandardOutput = true;
