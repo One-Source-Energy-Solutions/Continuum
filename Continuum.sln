@@ -11,58 +11,6 @@ Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "GUI Test Creator", "GUI Tes
 EndProject
 Project("{54435603-DBB4-11D2-8724-00A0C9A8B90C}") = "Continuum_Setup", "Continuum_Setup\Continuum_Setup.vdproj", "{192FD6DD-650B-423F-9408-F2E59183E566}"
 EndProject
-Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Continuum Installation Files", "Continuum Installation Files", "{466942EC-4CEF-4B27-97AB-F36D93BD66E8}"
-	ProjectSection(SolutionItems) = preProject
-		..\..\..\Dropbox\Continuum 3 Installation files\Continuum_Setup.msi = ..\..\..\Dropbox\Continuum 3 Installation files\Continuum_Setup.msi
-		..\..\..\Dropbox\Continuum 3 Installation files\SqlLocalDB_2019.msi = ..\..\..\Dropbox\Continuum 3 Installation files\SqlLocalDB_2019.msi
-	EndProjectSection
-EndProject
-Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Sample Data", "Sample Data", "{ECC860E4-CA66-4273-81B7-3E306585FFC7}"
-EndProject
-Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Met data", "Met data", "{4FFB2772-ED7D-46CA-AC73-A5F076B9EBEA}"
-	ProjectSection(SolutionItems) = preProject
-		..\..\..\Dropbox\Continuum 3 Installation files\Sample data\Met data\Met 1 TS.csv = ..\..\..\Dropbox\Continuum 3 Installation files\Sample data\Met data\Met 1 TS.csv
-		..\..\..\Dropbox\Continuum 3 Installation files\Sample data\Met data\Met_1.TAB = ..\..\..\Dropbox\Continuum 3 Installation files\Sample data\Met data\Met_1.TAB
-		..\..\..\Dropbox\Continuum 3 Installation files\Sample data\Met data\Met_2.TAB = ..\..\..\Dropbox\Continuum 3 Installation files\Sample data\Met data\Met_2.TAB
-		..\..\..\Dropbox\Continuum 3 Installation files\Sample data\Met data\Met_2001.TAB = ..\..\..\Dropbox\Continuum 3 Installation files\Sample data\Met data\Met_2001.TAB
-		..\..\..\Dropbox\Continuum 3 Installation files\Sample data\Met data\Met_3.TAB = ..\..\..\Dropbox\Continuum 3 Installation files\Sample data\Met data\Met_3.TAB
-		..\..\..\Dropbox\Continuum 3 Installation files\Sample data\Met data\Met_5444.TAB = ..\..\..\Dropbox\Continuum 3 Installation files\Sample data\Met data\Met_5444.TAB
-		..\..\..\Dropbox\Continuum 3 Installation files\Sample data\Met data\Met_9900.TAB = ..\..\..\Dropbox\Continuum 3 Installation files\Sample data\Met data\Met_9900.TAB
-	EndProjectSection
-EndProject
-Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Power & Thrust curves", "Power & Thrust curves", "{B695D7C3-FECB-4BED-9A1E-80C1BCE47218}"
-	ProjectSection(SolutionItems) = preProject
-		..\..\..\Dropbox\Continuum 3 Installation files\Sample data\Power & Thrust curves\Turbine 1.5 MW 2.csv = ..\..\..\Dropbox\Continuum 3 Installation files\Sample data\Power & Thrust curves\Turbine 1.5 MW 2.csv
-		..\..\..\Dropbox\Continuum 3 Installation files\Sample data\Power & Thrust curves\Turbine 1.5 MW.csv = ..\..\..\Dropbox\Continuum 3 Installation files\Sample data\Power & Thrust curves\Turbine 1.5 MW.csv
-		..\..\..\Dropbox\Continuum 3 Installation files\Sample data\Power & Thrust curves\Turbine 1850 kW.csv = ..\..\..\Dropbox\Continuum 3 Installation files\Sample data\Power & Thrust curves\Turbine 1850 kW.csv
-		..\..\..\Dropbox\Continuum 3 Installation files\Sample data\Power & Thrust curves\Turbine 4.2 MW.csv = ..\..\..\Dropbox\Continuum 3 Installation files\Sample data\Power & Thrust curves\Turbine 4.2 MW.csv
-	EndProjectSection
-EndProject
-Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Topo & LC data", "Topo & LC data", "{5C9083EA-BD3A-48DA-A88F-AD86ADB923A9}"
-	ProjectSection(SolutionItems) = preProject
-		..\..\..\Dropbox\Continuum 3 Installation files\Sample data\Topo & LC data\dblbnd.adf = ..\..\..\Dropbox\Continuum 3 Installation files\Sample data\Topo & LC data\dblbnd.adf
-		..\..\..\Dropbox\Continuum 3 Installation files\Sample data\Topo & LC data\hdr.adf = ..\..\..\Dropbox\Continuum 3 Installation files\Sample data\Topo & LC data\hdr.adf
-		..\..\..\Dropbox\Continuum 3 Installation files\Sample data\Topo & LC data\LC1108144640.tif = ..\..\..\Dropbox\Continuum 3 Installation files\Sample data\Topo & LC data\LC1108144640.tif
-		..\..\..\Dropbox\Continuum 3 Installation files\Sample data\Topo & LC data\metadata.xml = ..\..\..\Dropbox\Continuum 3 Installation files\Sample data\Topo & LC data\metadata.xml
-		..\..\..\Dropbox\Continuum 3 Installation files\Sample data\Topo & LC data\prj.adf = ..\..\..\Dropbox\Continuum 3 Installation files\Sample data\Topo & LC data\prj.adf
-		..\..\..\Dropbox\Continuum 3 Installation files\Sample data\Topo & LC data\sta.adf = ..\..\..\Dropbox\Continuum 3 Installation files\Sample data\Topo & LC data\sta.adf
-		..\..\..\Dropbox\Continuum 3 Installation files\Sample data\Topo & LC data\w001001.adf = ..\..\..\Dropbox\Continuum 3 Installation files\Sample data\Topo & LC data\w001001.adf
-		..\..\..\Dropbox\Continuum 3 Installation files\Sample data\Topo & LC data\w001001x.adf = ..\..\..\Dropbox\Continuum 3 Installation files\Sample data\Topo & LC data\w001001x.adf
-	EndProjectSection
-EndProject
-Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Turbine sites", "Turbine sites", "{6C15814D-CCB0-4812-94D6-889EC8222404}"
-	ProjectSection(SolutionItems) = preProject
-		..\..\..\Dropbox\Continuum 3 Installation files\Sample data\Turbine sites\Bobcat Bluff 3 turbines.csv = ..\..\..\Dropbox\Continuum 3 Installation files\Sample data\Turbine sites\Bobcat Bluff 3 turbines.csv
-		..\..\..\Dropbox\Continuum 3 Installation files\Sample data\Turbine sites\Bobcat Bluff turbines.csv = ..\..\..\Dropbox\Continuum 3 Installation files\Sample data\Turbine sites\Bobcat Bluff turbines.csv
-		..\..\..\Dropbox\Continuum 3 Installation files\Sample data\Turbine sites\Bobcat Bluff turbines.kml = ..\..\..\Dropbox\Continuum 3 Installation files\Sample data\Turbine sites\Bobcat Bluff turbines.kml
-	EndProjectSection
-EndProject
-Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Zones", "Zones", "{674A816D-F646-4191-BE38-B345ECA35723}"
-	ProjectSection(SolutionItems) = preProject
-		..\..\..\Dropbox\Continuum 3 Installation files\Sample data\Zones\Bobcat Bluff zones.csv = ..\..\..\Dropbox\Continuum 3 Installation files\Sample data\Zones\Bobcat Bluff zones.csv
-		..\..\..\Dropbox\Continuum 3 Installation files\Sample data\Zones\Bobcat bluff zones.kml = ..\..\..\Dropbox\Continuum 3 Installation files\Sample data\Zones\Bobcat bluff zones.kml
-	EndProjectSection
-EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
 		Debug|Any CPU = Debug|Any CPU
@@ -106,14 +54,6 @@ Global
 	EndGlobalSection
 	GlobalSection(SolutionProperties) = preSolution
 		HideSolutionNode = FALSE
-	EndGlobalSection
-	GlobalSection(NestedProjects) = preSolution
-		{ECC860E4-CA66-4273-81B7-3E306585FFC7} = {466942EC-4CEF-4B27-97AB-F36D93BD66E8}
-		{4FFB2772-ED7D-46CA-AC73-A5F076B9EBEA} = {ECC860E4-CA66-4273-81B7-3E306585FFC7}
-		{B695D7C3-FECB-4BED-9A1E-80C1BCE47218} = {ECC860E4-CA66-4273-81B7-3E306585FFC7}
-		{5C9083EA-BD3A-48DA-A88F-AD86ADB923A9} = {ECC860E4-CA66-4273-81B7-3E306585FFC7}
-		{6C15814D-CCB0-4812-94D6-889EC8222404} = {ECC860E4-CA66-4273-81B7-3E306585FFC7}
-		{674A816D-F646-4191-BE38-B345ECA35723} = {ECC860E4-CA66-4273-81B7-3E306585FFC7}
 	EndGlobalSection
 	GlobalSection(ExtensibilityGlobals) = postSolution
 		SolutionGuid = {CA5A014F-64FF-4B67-88E3-87EE9407CC8A}
